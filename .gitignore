@@ -1,0 +1,34 @@
+# Ambiente virtuale
+myenv/
+venv/
+env/
+ENV/
+
+# Database SQLite locale
+*.sqlite3
+db.sqlite3
+
+# File Python compilati
+*.pyc
+*.pyo
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File di sistema Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Media files (immagini caricate)
+media/
+
+# File di log e configurazioni locali
+*.log
+local_settings.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
