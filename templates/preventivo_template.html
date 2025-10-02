@@ -1,0 +1,28 @@
+<!-- riga 4-28 Lorenzo 02/10 -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Preventivo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        h1 { color: navy; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        ul { list-style: none; padding: 0; }
+        li { margin-bottom: 5px; }
+        .totale { font-weight: bold; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Preventivo</h1>
+    <p><strong>Cliente:</strong> {{ cliente_nome }}</p>
+    <p><strong>Data:</strong> {{ data_preventivo }}</p>
+    <p><strong>Dettagli:</strong></p>
+    <ul>
+        {% for item in preventivo_items %}
+            <li>{{ item.descrizione }} - €{{ item.prezzo }}</li>
+        {% endfor %}
+    </ul>
+    <p class="totale">Totale: €{{ totale }}</p>
+</body>
+</html>
