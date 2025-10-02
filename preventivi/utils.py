@@ -1,3 +1,7 @@
+
+# inizio  modifica 02/10/2025 nicola marella
+
+
 from django.core.mail import send_mail, EmailMessage
 from django.template.loader import render_to_string
 from django.utils.html import strip_tags
@@ -26,3 +30,6 @@ def invia_email_preventivo_con_pdf(cliente, preventivo, file_pdf_path):
         email.attach_file(file_pdf_path)
 
     email.send()
+
+
+#Fine modifica 02/10/2025 nicola marella 

@@ -58,8 +58,14 @@ ROOT_URLCONF = 'negozio_cucine.urls'
 
 TEMPLATES = [
     {
+
+        # inizio modifica 02/10/2025 nicola marella
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
         'DIRS': [os.path.join(BASE_DIR, 'templates')],
+
+        # fine modifica 02/10/2025 nicola marella
+
+        
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -125,9 +131,17 @@ STATIC_URL = 'static/'
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
+
+# inizio  modifica 02/10/2025 nicola marella
+
+
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
 
+
+
 DEFAULT_FROM_EMAIL = 'test@localhost'
 
+
+# fine modifica 02/10/2025 nicola marella
