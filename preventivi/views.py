@@ -30,3 +30,5 @@ def genera_preventivo_pdf(request):
     response['Content-Disposition'] = 'attachment; filename="preventivo.pdf"'
     response.write(result)
     return response
+
+#Ciao
