@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Catalogo Prodotti{% endblock %}
+
+{% block content %}
+<h1>Catalogo Prodotti</h1>
+
+<div>
+    <strong>Filtra per Categoria:</strong>
+    <ul>
+        <li><a href="{% url 'catalogo' %}">Tutte</a></li>
+        {% for categoria in categorie %}
+            <li>
+                <a href="{% url 'catalogo' %}?categoria={{ categoria.slug }}">
+                    {{ categoria.nome }}
+                </a>
+            </li>
+        {% endfor %}
+    </ul>
+</div>
+
+<ul>
+    {% for prodotto in prodotti %}
+        <li>
+            <a href="{% url 'dettaglio_prodotto' prodotto.slug %}">{{ prodotto.nome }}</a>
+            - €{{ prodotto.prezzo_base }}
+        </li>
+    {% empty %}
+        <li>Nessun prodotto disponibile.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{{ prodotto.nome }}{% endblock %}
+
+{% block content %}
+<h1>{{ prodotto.nome }}</h1>
+<p>{{ prodotto.descrizione }}</p>
+<p>Prezzo base: €{{ prodotto.prezzo_base }}</p>
+
+<h3>Immagini</h3>
+<div>
+    {% for immagine in prodotto.immagineprodotto_set.all %}
+        <img src="{{ immagine.file_immagine.url }}" alt="{{ immagine.alt_text }}" style="width:200px; height:auto; margin-right:10px;" />
+    {% empty %}
+        <p>Nessuna immagine disponibile.</p>
+    {% endfor %}
+</div>
+
+{% endblock %}
