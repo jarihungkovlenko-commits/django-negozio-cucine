@@ -134,7 +134,14 @@ STATIC_URL = 'static/'
 
 # inizio  modifica 02/10/2025 nicola marella
 
+## Inizio Media files (Immagini caricate dagli utenti) Mattia 03-10
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
 
+# Default primary key field type
+# https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
+
+##fine media files Mattia 03-10
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
